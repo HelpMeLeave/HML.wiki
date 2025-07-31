@@ -12,6 +12,7 @@
 ## 🎨 Design/UI
 
 ### Wireframe & Theme
+
 - [ ] Wireframes (Figma or static MDX page)
 - [ ] Define core color palette for both light and dark modes
   - [ ] Light
@@ -23,6 +24,7 @@
   - [ ] Success
 
 ### Layout
+
 - [ ] Define core layout structure
   - [ ] Determine breakpoints for responsive design
 - [ ] Create base layout components
@@ -34,6 +36,7 @@
 ### Core UI Components
 
 #### Form
+
 - [ ] Input
 - [ ] Checkbox
 - [ ] Radio
@@ -41,6 +44,7 @@
 - [ ] Toggle
 
 #### General
+
 - [ ] Button
 - [ ] Card
 - [ ] Modal
@@ -62,6 +66,7 @@
 ## 🧠 Known API/Server Logic
 
 ### Server
+
 - [ ] Update User cookies on `<FavoriteBtn/>` click
 - [ ] Update User cookies on `<BookmarkBtn/>` click
 
@@ -73,15 +78,18 @@
 
 ## 🗺️ Feature Roadmap (High-Level)
 
-- User Intake Questionnaire
+- [ ] **User Intake Questionnaire**:
   - Collects identity, risk factors, and goals
-- Country Comparison Matrix
+  - Can be stored locally via cookies
+- [ ] **Country Comparison Matrix**:
   - Compares immigration friendliness, rights, safety, healthcare, etc.
-- [ ] Identity-Based Filters
-  - For LGBTQ+, disabled, BIPOC, and other at-risk groups
-- [ ] Resource Library
+  - Use profile indexes from sources like 
+- [ ] **Identity-Based Filters**
+  - For LGBTQIA+, disabled, BIPOC, and other at-risk groups
+- [ ] **Resource Library**
   - Vetted external links for legal aid, mutual aid, therapy, etc.
-- [ ] Privacy-First Design
+  - Prioritize official government resources from each country or reputable NGOs
+- [ ] **Privacy-First Design**
   - Minimal data storage, no analytics, cookie opt-in, anonymized routing
-- [ ] Offline/Exportable Content
+- [ ] **Offline/Exportable Content**
   - Allow for "survival pack" download or bookmarkable route
