@@ -1,6 +1,3 @@
-# Roadmap
-***
-
 ## 👩‍💻 Baseline & Dependencies
 
 - [x] Repo initialized
