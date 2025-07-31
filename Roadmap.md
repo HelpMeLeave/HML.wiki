@@ -59,7 +59,7 @@
 
 ***
 
-## Known API/Server Logic
+## 🧠 Known API/Server Logic
 
 ### Server
 - [ ] Update User cookies on `<FavoriteBtn/>` click
@@ -71,7 +71,7 @@
 
 ***
 
-## Feature Roadmap (High-Level)
+## 🗺️ Feature Roadmap (High-Level)
 
 - User Intake Questionnaire
   - Collects identity, risk factors, and goals
